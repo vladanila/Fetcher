@@ -10,6 +10,34 @@
 | :---: | :---: |
 | ![Movies, TV & Anime Search](docs/screenshots/search-dark.png) | ![Settings View](docs/screenshots/settings-dark.png) |
 
+## Download
+
+Available for **Windows**, **macOS**, and **Linux**. Direct downloads for `v0.1.0` (or browse [all releases](https://github.com/vladanila/Fetcher/releases)):
+
+| Installer (`v0.1.0`) | Platform | Download |
+| --- | --- | --- |
+| `Fetcher_0.1.0_x64-setup.exe` | Windows 10/11 64-bit installer (recommended) | [Download](https://github.com/vladanila/Fetcher/releases/download/v0.1.0/Fetcher_0.1.0_x64-setup.exe) |
+| `Fetcher_0.1.0_x64_en-US.msi` | Windows 10/11 64-bit MSI installer | [Download](https://github.com/vladanila/Fetcher/releases/download/v0.1.0/Fetcher_0.1.0_x64_en-US.msi) |
+| `Fetcher_0.1.0_universal.dmg` | macOS Universal (M-series & Intel) | [Download](https://github.com/vladanila/Fetcher/releases/download/v0.1.0/Fetcher_0.1.0_universal.dmg) |
+| `Fetcher_0.1.0_amd64.AppImage` | Linux x86_64 AppImage (portable) | [Download](https://github.com/vladanila/Fetcher/releases/download/v0.1.0/Fetcher_0.1.0_amd64.AppImage) |
+| `Fetcher_0.1.0_amd64.deb` | Debian / Ubuntu x86_64 `.deb` | [Download](https://github.com/vladanila/Fetcher/releases/download/v0.1.0/Fetcher_0.1.0_amd64.deb) |
+| `Fetcher-0.1.0-1.x86_64.rpm` | Fedora / RHEL x86_64 `.rpm` | [Download](https://github.com/vladanila/Fetcher/releases/download/v0.1.0/Fetcher-0.1.0-1.x86_64.rpm) |
+
+<details>
+<summary>Verify SHA-256 checksums</summary>
+
+| File | SHA-256 |
+| --- | --- |
+| `Fetcher_0.1.0_x64-setup.exe` | `c0739c2b9b473c550ce0ad6c1ffe03b5a32f32daf332ad219a4d102e27bb469c` |
+| `Fetcher_0.1.0_x64_en-US.msi` | `ff9d528f4e26487cb17df9034a0dd518667d3e21bb0a273583d90555461e64ca` |
+| `Fetcher_0.1.0_universal.dmg` | `feb631f22b9475da5be5e09e7abc03b178efd68db7b60a539c02a89fcd5f2b73` |
+| `Fetcher_0.1.0_amd64.AppImage` | `8ff642b7889fb8c4c636987418987c6fb103c8901ae06c845e5a79a2662bc302` |
+| `Fetcher_0.1.0_amd64.deb` | `2b732baf48b46487a65ee4e64c5f8ab47cd4cc31ad6ccbecbd7bbde66bea71a2` |
+| `Fetcher-0.1.0-1.x86_64.rpm` | `d1d1b835db7bd6c628c2b4f648cfb0513490eff24fcdd9f555a223c8338c8338` |
+| `Fetcher_universal.app.tar.gz` | `3fb471bba24f7be227845e59e2524278b74addff45c9313279f688d81dcd7369` |
+
+</details>
+
 ## Features
 
 - **Native Rust BitTorrent Engine (`librqbit` 9.1)**
@@ -54,7 +82,7 @@ npm run tauri dev
 npm run tauri build
 ```
 
-Pushing a version tag (for example `v0.1.0`) triggers [`.github/workflows/release.yml`](.github/workflows/release.yml) to build macOS (`.dmg`), Windows (`.exe`/`.msi`), and Linux (`.AppImage`/`.deb`) GitHub Release drafts automatically.
+Pushing a version tag (for example `v0.1.0`) triggers [`.github/workflows/release.yml`](.github/workflows/release.yml) to build macOS (`.dmg`), Windows (`.exe`/`.msi`), and Linux (`.AppImage`/`.deb`/`.rpm`) GitHub Release drafts automatically.
 
 ## License
 
