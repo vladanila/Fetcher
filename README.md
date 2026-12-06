@@ -4,8 +4,6 @@
   <p>A fast, standalone desktop torrent download manager dedicated to <strong>movies, TV shows, and anime</strong>, built with <strong>Rust</strong> (<code>librqbit</code> + <strong>Tauri v2</strong>).</p>
 </div>
 
-## Screenshots
-
 ![Downloads and Inspector (Light Theme)](docs/screenshots/transfers-light.png)
 
 | Movies, TV & Anime Search (Dark Theme) | Settings & Integration (Dark Theme) |
