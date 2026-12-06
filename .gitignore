@@ -1,0 +1,20 @@
+# Build & dependencies
+node_modules/
+dist/
+dist-ssr/
+src-tauri/target/
+src-tauri/gen/
+*.local
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Fetcher runtime data
+fetcher-session/
+*.torrent
+*.log

@@ -1,0 +1,136 @@
+/* Design Tokens for Fetcher */
+
+:root {
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, "Cascadia Mono", "Consolas", monospace;
+
+  /* Light Mode (Default) */
+  --bg-window: #f5f5f7;
+  --bg-sidebar: rgba(242, 242, 247, 0.78);
+  --bg-toolbar: rgba(255, 255, 255, 0.82);
+  --bg-surface: #ffffff;
+  --bg-surface-secondary: #f0f0f5;
+  --bg-surface-hover: rgba(0, 0, 0, 0.04);
+  --bg-surface-selected: rgba(0, 122, 255, 0.11);
+  --bg-input: rgba(118, 118, 128, 0.12);
+  --bg-sheet: rgba(255, 255, 255, 0.94);
+  --bg-scrim: rgba(0, 0, 0, 0.34);
+
+  --border-hairline: rgba(0, 0, 0, 0.08);
+  --border-control: rgba(0, 0, 0, 0.14);
+
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  --text-tertiary: #8e8e93;
+
+  --accent: #007aff;
+  --accent-hover: #0066d6;
+  --accent-soft: rgba(0, 122, 255, 0.12);
+  --on-accent: #ffffff;
+
+  --status-blue: #007aff;
+  --status-green: #28a745;
+  --status-orange: #ff9500;
+  --status-red: #ff3b30;
+  --status-gray: #8e8e93;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 0 0 1px var(--border-hairline);
+  --shadow-sheet: 0 24px 60px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.08);
+  --shadow-pill: 0 1px 2px rgba(0, 0, 0, 0.08);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+}
+
+:root[data-theme="dark"] {
+  --bg-window: #1c1c1e;
+  --bg-sidebar: rgba(34, 34, 38, 0.78);
+  --bg-toolbar: rgba(38, 38, 42, 0.82);
+  --bg-surface: #252528;
+  --bg-surface-secondary: #2c2c30;
+  --bg-surface-hover: rgba(255, 255, 255, 0.06);
+  --bg-surface-selected: rgba(10, 132, 255, 0.18);
+  --bg-input: rgba(118, 118, 128, 0.24);
+  --bg-sheet: rgba(38, 38, 42, 0.96);
+  --bg-scrim: rgba(0, 0, 0, 0.56);
+
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-control: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1a6;
+  --text-tertiary: #6e6e73;
+
+  --accent: #0a84ff;
+  --accent-hover: #2190ff;
+  --accent-soft: rgba(10, 132, 255, 0.18);
+  --on-accent: #ffffff;
+
+  --status-blue: #0a84ff;
+  --status-green: #30d158;
+  --status-orange: #ff9f0a;
+  --status-red: #ff453a;
+  --status-gray: #8e8e93;
+
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.24), 0 0 0 1px var(--border-hairline);
+  --shadow-sheet: 0 28px 72px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.12);
+  --shadow-pill: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* Accent Color Variants */
+:root[data-accent="indigo"] {
+  --accent: #5856d6;
+  --accent-hover: #4947c4;
+  --accent-soft: rgba(88, 86, 214, 0.14);
+}
+:root[data-theme="dark"][data-accent="indigo"] {
+  --accent: #5e5ce6;
+  --accent-hover: #706ef0;
+  --accent-soft: rgba(94, 92, 230, 0.2);
+}
+
+:root[data-accent="purple"] {
+  --accent: #af52de;
+  --accent-hover: #9b40cb;
+  --accent-soft: rgba(175, 82, 222, 0.14);
+}
+:root[data-theme="dark"][data-accent="purple"] {
+  --accent: #bf5af2;
+  --accent-hover: #ca72f6;
+  --accent-soft: rgba(191, 90, 242, 0.2);
+}
+
+:root[data-accent="pink"] {
+  --accent: #ff2d55;
+  --accent-hover: #e52046;
+  --accent-soft: rgba(255, 45, 85, 0.14);
+}
+:root[data-theme="dark"][data-accent="pink"] {
+  --accent: #ff375f;
+  --accent-hover: #ff5275;
+  --accent-soft: rgba(255, 55, 95, 0.2);
+}
+
+:root[data-accent="orange"] {
+  --accent: #ff9500;
+  --accent-hover: #e58600;
+  --accent-soft: rgba(255, 149, 0, 0.14);
+}
+:root[data-theme="dark"][data-accent="orange"] {
+  --accent: #ff9f0a;
+  --accent-hover: #ffad2e;
+  --accent-soft: rgba(255, 159, 10, 0.2);
+}
+
+:root[data-accent="green"] {
+  --accent: #28a745;
+  --accent-hover: #218f3b;
+  --accent-soft: rgba(40, 167, 69, 0.14);
+}
+:root[data-theme="dark"][data-accent="green"] {
+  --accent: #30d158;
+  --accent-hover: #47dc6c;
+  --accent-soft: rgba(48, 209, 88, 0.2);
+}
